@@ -1,6 +1,15 @@
 ### Install Terraform
-* Download Terraform 0.11.14: https://releases.hashicorp.com/terraform/0.11.14/terraform_0.11.14_darwin_amd64.zip
+* Download Terraform 0.11.14: `https://releases.hashicorp.com/terraform/0.11.14/terraform_0.11.14_darwin_amd64.zip`
 * Unpack the ZIP
-* Copy **terraform** to /usr/local/bin
+* Copy `terraform` to `/usr/local/bin`
+
+***
+
+### Launch 3 Ubuntu EC2 instances ###
+* `CD` into the `terraform` folder
+* Run `terraform init` to create `.terraform` directory and install the AWS plugin
+* Run `terraform apply` to apply (or execute) the configuration; enter `yes` at prompt
+* Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view your the status of your instance
+
 
 
