@@ -5,6 +5,11 @@
 
 ***
 
+### Install AWS CLI
+* https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html
+* Run `aws configure` to create your .aws directory and save your AWS credentials
+* Run `aws --version`
+
 ### Launch 3 Ubuntu EC2 instances ###
 * `CD` into the `terraform` folder
 * Run `terraform init` to create `.terraform` directory and install the AWS plugin
