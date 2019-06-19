@@ -12,6 +12,12 @@
 
 ***
 
+### Clone repo
+
+* Run `git clone git@github.com:billychow68/terraform-ansible.git`
+
+***
+
 ### Create Example 1
 * `mkdir example`
 * `cd` into `example`
