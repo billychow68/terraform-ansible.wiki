@@ -19,10 +19,9 @@
 ***
 
 ### Create Example 1
-* `mkdir example`
-* `cd` into `example`
-
-* 
+* `cd example`
+* Run `terraform init`
+* Run `terraform apply` and `yes` when prompted
 
 ### Launch 3 Ubuntu EC2 instances ###
 * `cd` into the `terraform` folder
