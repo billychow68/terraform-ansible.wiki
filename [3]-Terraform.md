@@ -1,5 +1,5 @@
 ### References
-* https://learn.hashicorp.com/terraform/getting-started/
+* `https://learn.hashicorp.com/terraform/getting-started/install`
 
 ***
 
