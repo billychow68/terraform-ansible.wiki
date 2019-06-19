@@ -10,8 +10,16 @@
 * Run `aws configure` to create your `.aws` directory (stores your AWS access key and secret)
 * Run `aws --version`
 
+***
+
+### Create Example 1
+* `mkdir example`
+* `cd` into `example`
+
+* 
+
 ### Launch 3 Ubuntu EC2 instances ###
-* `CD` into the `terraform` folder
+* `cd` into the `terraform` folder
 * Run `terraform init` to create `.terraform` directory and install the AWS plugin
 * Run `terraform apply` to apply (or execute) the configuration; enter `yes` at prompt
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view your the status of your instance
