@@ -7,5 +7,5 @@
 
 ### Install AWS CLI
 * https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html
-* Run `aws configure` to create your `.aws` directory (stores your AWS access key and secret)
-* Run `aws --version`
+* Run `aws --version
+* Run `aws configure` (ensure that your `.aws` directory was created and your AWS credentials are stored there)
