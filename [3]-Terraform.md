@@ -3,7 +3,7 @@
 
 ***
 
-### Clone repo
+### Clone Repo
 
 * Run `git clone git@github.com:billychow68/terraform-ansible.git`
 
