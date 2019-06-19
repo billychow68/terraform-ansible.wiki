@@ -1,3 +1,8 @@
+### References
+* https://learn.hashicorp.com/terraform/getting-started/
+
+***
+
 ### Clone repo
 
 * Run `git clone git@github.com:billychow68/terraform-ansible.git`
