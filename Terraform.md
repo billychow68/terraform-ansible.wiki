@@ -18,8 +18,8 @@
 
 ***
 
-### Create Example 1
-* `cd example`
+### Launch Example 1
+* `cd terraform-ansible/example/`
 * Run `terraform init`
 * Run `terraform apply` and `yes` when prompted
 
