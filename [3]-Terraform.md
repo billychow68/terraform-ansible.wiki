@@ -1,14 +1,9 @@
 ### References
 * `https://learn.hashicorp.com/terraform/getting-started/install`
-
 ***
-
 ### Clone Repo
-
 * Run `git clone git@github.com:billychow68/terraform-ansible.git`
-
 ***
-
 ### Launch Example 1
 * `cd terraform-ansible/example/`
 * Run `terraform init`
@@ -17,8 +12,8 @@
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view your the status of your instance
 * Run `cat ip_address.txt` to get the elastic IPs
 * Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>`
-* Run `terraform destroy` 
-
+* Run `terraform destroy`
+***
 ### Launch 3 Ubuntu EC2 instances ###
 * `cd` into the `terraform` folder
 * Run `terraform init` to create `.terraform` directory and install the AWS plugin
