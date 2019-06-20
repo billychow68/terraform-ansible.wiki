@@ -15,6 +15,8 @@
 * Run `terraform apply` and enter `yes` when prompted for a value
 * Run `terraform show` to display state info
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view your the status of your instance
+* Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<PUBLIC_DNS>`
+* Run `cat ip_address.txt`
 * Run `terraform destroy` to destroy the resource we just created
 
 ### Launch 3 Ubuntu EC2 instances ###
