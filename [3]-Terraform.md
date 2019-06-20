@@ -8,8 +8,8 @@
 * `cd terraform-ansible/example/`
 * Run `terraform init`
 * Run `terraform apply` and enter `yes` when prompted for a value
-* Run `terraform show` to display state info
-* Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view your the status of your instance
+* Run `terraform show` to display the state info
+* Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view the the status of your instance
 * Run `cat ip_address.txt` to get the elastic IPs
 * Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>`
 * Run `terraform destroy`
