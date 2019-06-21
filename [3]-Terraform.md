@@ -10,8 +10,8 @@
 * Run `terraform apply` and enter `yes` when prompted for a value
 * Run `terraform show` to display the state info
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:)to view the the status of your instance
-* Run `cat ip_address.txt` to get the elastic IPs
-* Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>`
+* Run `cat ip_address.txt` or `terraform output` to get the elastic IPs
+* Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>` (enter `exit` to return to host)
 * Run `terraform destroy`
 ***
 ### Launch 3 Ubuntu EC2 instances ###
