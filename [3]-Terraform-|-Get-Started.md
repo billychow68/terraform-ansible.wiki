@@ -5,7 +5,7 @@
 * Run `git clone git@github.com:billychow68/terraform-ansible.git`
 ***
 ### Launch Example 1
-* `cd terraform-ansible/example/`
+* `cd terraform-ansible/getting-started/`
 * Run `terraform init`
 * Run `terraform apply` and enter `yes` when prompted for a value
 * Run `terraform show` to display the state info
