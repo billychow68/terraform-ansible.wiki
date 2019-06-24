@@ -14,13 +14,15 @@
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:) to view the the status of your instance
 * Run `cat ip_address.txt` or `terraform output` to get the elastic IPs
 * Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>` (enter `exit` to return to host)
+* Run `curl http://<ELASTIC IP>:8080` to see hello world message
+* Run `terraform destroy`
 ***
 ### Modules
 * `cd modules`
-* `terraform get` (download and install modules for the configuration)
-* 
-* Run `curl http://<ELASTIC IP>:8080` to see hello world message
-* Run `terraform destroy`
+* Run `terraform get` (download and install modules for the configuration)
+* `cd modules/dev/services/frontend-app`
+* Run `terraform init`
+*  
 ***
 ### Launch 3 Ubuntu EC2 instances ###
 * `cd` into the `terraform` folder
