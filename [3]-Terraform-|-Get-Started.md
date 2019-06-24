@@ -6,7 +6,7 @@
 ### Clone Repo
 * Run `git clone git@github.com:billychow68/terraform-ansible.git`
 ***
-### Launch Example 1
+### Get Started app
 * `cd terraform-ansible/getting-started/`
 * Run `terraform init`
 * Run `terraform apply` and enter `yes` when prompted for a value
@@ -14,6 +14,11 @@
 * Go to [AWS Instance Page](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:) to view the the status of your instance
 * Run `cat ip_address.txt` or `terraform output` to get the elastic IPs
 * Run `ssh -i ~/.ssh/ec2-key-pair ubuntu@<ELASTIC_IP>` (enter `exit` to return to host)
+***
+### Modules
+* `cd modules`
+* `terraform get` (download and install modules for the configuration)
+* 
 * Run `curl http://<ELASTIC IP>:8080` to see hello world message
 * Run `terraform destroy`
 ***
