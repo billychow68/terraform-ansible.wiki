@@ -25,6 +25,8 @@
 ***
 ### Setup Infrastructure Live (dev, qa, stage, prod)
 * Run `cd infrastructure-live/dev/services/frontend-app`
+* Edit `main.tf` with the correct tag:
+  * `source = "git::git@github.com:billychow68/infrastructure-modules.git//modules//services//frontend-app?ref=v0.0.1"`
 * Run `terraform init`
 * Run `terraform apply` and enter `yes` when prompted for a value
 * Run `terraform show` to display the state of the resources
